@@ -1,0 +1,169 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<title>اعرض عقارك للبيع – Link Real Estate Sy</title>
+<meta name="claude:search" content="استمارة إلكترونية من ثلاث خطوات لأصحاب العقارات الراغبين ببيع عقارهم: بيانات التواصل، مواصفات العقار (النوع، المنطقة، المساحة، الملكية، الميزات)، السعر. تعرض معاينة للإعلان وترسل البيانات منظمة عبر رسالة واتساب جاهزة. بألوان بنية وخضراء.">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Tajawal:wght@400;500;700&display=swap">
+<style>
+:root{--bg:#ece5dc;--ink:#3d2b22;--mut:#6f5d52;--card:#fffaf4;--brand:#2f7d3b;--brown:#5a4033;--line:#d3c6b9;--err:#b3261e;color-scheme:light;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#1d1814;--ink:#efe6db;--mut:#b9a99b;--card:#2a231d;--brand:#6fbf7b;--brown:#d8c3b0;--line:#4a3f36;--err:#ff8a80;color-scheme:dark}}
+:root[data-theme="dark"]{--bg:#1d1814;--ink:#efe6db;--mut:#b9a99b;--card:#2a231d;--brand:#6fbf7b;--brown:#d8c3b0;--line:#4a3f36;--err:#ff8a80;color-scheme:dark}
+html{scroll-padding-top:env(safe-area-inset-top,0px)}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);font-family:Tajawal,"Segoe UI",Tahoma,sans-serif;line-height:1.7}
+.wrap{max-width:640px;margin:0 auto;padding:16px}
+header{display:flex;align-items:center;gap:14px;margin-bottom:12px}
+.logo{width:64px;height:auto;border-radius:12px;background:#fff;padding:4px;flex:none}
+h1{font-size:1.25rem;margin:0;line-height:1.3;color:var(--brown)}
+header p{margin:2px 0 0;color:var(--mut);font-size:.9rem}
+.track{height:8px;background:var(--line);border-radius:8px;overflow:hidden;margin:14px 0 6px}
+#bar{height:100%;width:33%;background:var(--brand);transition:width .3s}
+.dots{display:flex;justify-content:space-between;font-size:.8rem;color:var(--mut);margin-bottom:14px}
+.dot.on{color:var(--brand);font-weight:700}
+.card{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:16px;margin-bottom:14px}
+h2{font-size:1.05rem;margin:0 0 12px;color:var(--brown)}
+label.f{display:block;margin-bottom:12px;font-weight:500}
+label.f small{display:block;color:var(--mut);font-weight:400;font-size:.8rem}
+.req{color:var(--err)}
+input[type=text],input[type=tel],input[type=number],select,textarea{width:100%;font:inherit;color:inherit;background:var(--bg);border:1.5px solid var(--line);border-radius:12px;padding:11px 12px;margin-top:4px;min-height:46px}
+textarea{min-height:96px;resize:vertical}
+input:focus,select:focus,textarea:focus{outline:3px solid var(--brand);outline-offset:1px;border-color:var(--brand)}
+input:user-invalid,select:user-invalid{border-color:var(--err)}
+.row{display:grid;grid-template-columns:1fr 1fr;gap:10px}
+.pills,.chips{display:flex;flex-wrap:wrap;gap:8px;margin-top:6px}
+.chip{position:relative}
+.chip input{position:absolute;opacity:0;inset:0;cursor:pointer}
+.chip span{display:block;padding:8px 14px;border:1.5px solid var(--line);border-radius:999px;background:var(--bg);font-size:.92rem}
+.chip input:checked+span{background:var(--brand);border-color:var(--brand);color:#fff}
+.chip input:focus-visible+span{outline:3px solid var(--brand);outline-offset:2px}
+.hint{color:var(--mut);font-size:.82rem;margin:-6px 0 12px}
+.cnt{float:left;color:var(--mut);font-size:.8rem}
+button,.btn{font:inherit;border:0;border-radius:12px;padding:12px 18px;min-height:48px;cursor:pointer;font-weight:700;text-decoration:none;display:inline-flex;align-items:center;justify-content:center}
+.pri{background:var(--brand);color:#fff}.sec{background:transparent;border:1.5px solid var(--line);color:var(--ink)}
+button:focus-visible,.btn:focus-visible{outline:3px solid var(--brand);outline-offset:2px}
+.nav{display:flex;gap:10px}.nav .pri{flex:1}
+.wa{background:#1f9d55;color:#fff;width:100%;font-size:1.05rem}
+.pv{border:2px dashed var(--brand);border-radius:14px;padding:12px 14px;background:var(--bg)}
+.pv b{color:var(--brown)}.pv .pr{font-size:1.4rem;font-weight:700;color:var(--brand)}
+.pv p{margin:2px 0}
+.ck{display:flex;gap:10px;align-items:flex-start;margin:12px 0}
+.ck input{width:22px;height:22px;margin-top:5px;flex:none;accent-color:var(--brand)}
+#done{display:none}
+#done textarea{font-size:.85rem;min-height:140px}
+ol{padding-inline-start:20px;margin:8px 0}
+footer{text-align:center;color:var(--mut);font-size:.8rem;padding:8px 0 24px}
+[hidden]{display:none!important}
+</style>
+</head>
+<body>
+<div class="wrap">
+<header>
+  <img class="logo" src="data:image/jpeg;base64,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" alt="شعار Link Real Estate Sy">
+  <div><h1>اعرض عقارك للبيع معنا</h1><p>املأ البيانات في دقيقتين، وسيصلنا طلبك منظماً عبر واتساب.</p></div>
+</header>
+<div class="track"><div id="bar"></div></div>
+<div class="dots"><span class="dot on" data-s="1">1. بيانات التواصل</span><span class="dot" data-s="2">2. مواصفات العقار</span><span class="dot" data-s="3">3. السعر والإرسال</span></div>
+
+<form name="f" id="f" novalidate autocomplete="on">
+<section class="step card" data-s="1">
+  <h2>بيانات صاحب العلاقة</h2>
+  <label class="f">الاسم الكامل <span class="req">*</span><input type="text" name="name" required autocomplete="name"></label>
+  <label class="f">رقم الهاتف / واتساب <span class="req">*</span><small>مثال: 0944xxxxxx أو +963...</small><input type="tel" name="phone" required inputmode="tel" pattern="[0-9٠-٩+ ]{8,18}" title="أدخل رقماً صحيحاً (8 أرقام على الأقل)" autocomplete="tel"></label>
+  <div class="f"><span>صفتك</span>
+    <div class="pills">
+      <label class="chip"><input type="radio" name="role" value="مالك العقار" checked><span>مالك العقار</span></label>
+      <label class="chip"><input type="radio" name="role" value="وكيل مفوّض بالبيع"><span>وكيل مفوّض</span></label>
+      <label class="chip"><input type="radio" name="role" value="وسيط"><span>وسيط</span></label>
+    </div></div>
+  <label class="f" style="margin-top:12px">أفضل وقت للتواصل
+    <select name="time"><option>في أي وقت</option><option>صباحاً</option><option>بعد الظهر</option><option>مساءً</option></select></label>
+</section>
+
+<section class="step card" data-s="2" hidden>
+  <h2>مواصفات العقار</h2>
+  <label class="f">نوع العقار <span class="req">*</span>
+    <select name="type" required><option value="">اختر النوع</option><option>شقة</option><option>شقة دوبلكس</option><option>فيلا</option><option>مزرعة</option><option>أرض زراعية</option><option>أرض سكنية</option><option>أرض مع استراحة</option><option>محل تجاري</option><option>مكتب</option><option>مبنى كامل</option><option>أخرى</option></select></label>
+  <label class="f">المنطقة <span class="req">*</span>
+    <select name="region" required><option value="">اختر المنطقة</option><option>بلودان</option><option>الزبداني</option><option>بقين</option><option>مضايا</option><option>سرغايا</option><option value="أخرى">منطقة أخرى (أكتبها)</option></select></label>
+  <label class="f" id="ro" hidden>اكتب اسم المنطقة أو البلدة <span class="req">*</span><input type="text" name="regionOther" placeholder="مثال: القلمون، يبرود..."></label>
+  <label class="f">العنوان التفصيلي<small>للمكتب فقط، ولا يُنشر في الإعلان</small><input type="text" name="addr" autocomplete="street-address"></label>
+  <div class="row">
+    <label class="f">المساحة الكلية (م²) <span class="req">*</span><input type="number" name="area" required min="1" inputmode="numeric"></label>
+    <label class="f bld">مساحة البناء (م²)<input type="number" name="built" min="0" inputmode="numeric"></label>
+  </div>
+  <div class="row bld">
+    <label class="f">عدد الغرف<input type="number" name="rooms" min="0" max="30" inputmode="numeric"></label>
+    <label class="f">عدد الحمامات<input type="number" name="baths" min="0" max="20" inputmode="numeric"></label>
+  </div>
+  <label class="f bld">حالة الإكساء
+    <select name="finish"><option value="">غير محدد</option><option>على الهيكل</option><option>إكساء جزئي</option><option>إكساء كامل</option><option>سوبر ديلوكس</option></select></label>
+  <label class="f">نوع الملكية <span class="req">*</span>
+    <select name="own" required><option value="">اختر</option><option>طابو أخضر</option><option>حكم محكمة</option><option>وكالة كاتب بالعدل</option><option>أخرى</option></select></label>
+  <div class="f"><span>الميزات المتوفرة</span><div class="chips" id="feats"></div></div>
+  <label class="f" style="margin-top:12px">وصف إضافي <span class="cnt" id="cnt">0 / 300</span><textarea name="desc" maxlength="300" placeholder="مثال: قريبة من الخدمات، إطلالة على الجبل، حديقة مسوّرة..."></textarea></label>
+</section>
+
+<section class="step card" data-s="3" hidden>
+  <h2>السعر والتأكيد</h2>
+  <label class="f">السعر المطلوب بالدولار ($) <span class="req">*</span><input type="number" name="price" required min="1" inputmode="numeric"></label>
+  <div class="f"><span>هل السعر قابل للتفاوض؟</span><div class="pills">
+    <label class="chip"><input type="radio" name="neg" value="قابل للتفاوض" checked><span>نعم</span></label>
+    <label class="chip"><input type="radio" name="neg" value="سعر نهائي"><span>لا، سعر نهائي</span></label></div></div>
+  <h2 style="margin-top:16px">معاينة إعلانك</h2>
+  <div class="pv" id="pv" aria-live="polite"></div>
+  <label class="ck"><input type="checkbox" name="ok" required><span>أؤكد أن المعلومات صحيحة، وأنني مالك العقار أو مفوّض بعرضه، وأوافق على نشر الإعلان (من دون العنوان التفصيلي ورقم الهاتف) في المجلة ومنصات Link Real Estate Sy.</span></label>
+  <button type="button" class="wa" id="send">إرسال الطلب عبر واتساب</button>
+  <p class="hint" style="margin-top:8px">سيفتح واتساب برسالة جاهزة، وتبقى عليك ضغطة إرسال واحدة.</p>
+</section>
+
+<div class="nav" id="nav"><button type="button" class="sec" id="bBack" hidden>رجوع</button><button type="button" class="pri" id="bNext">التالي</button></div>
+</form>
+
+<section class="card" id="done">
+  <h2>تم تجهيز طلبك</h2>
+  <ol><li>اضغط إرسال في واتساب لإكمال الطلب.</li><li>أرسل صور العقار (وفيديو إن وجد) في المحادثة نفسها.</li><li>سيتواصل معك فريقنا لتأكيد البيانات وإعطائك كود العقار.</li></ol>
+  <a class="btn pri" id="again" target="_blank" rel="noopener" style="width:100%;margin:8px 0">لم يفتح واتساب؟ اضغط هنا</a>
+  <label class="f">أو انسخ الرسالة وأرسلها يدوياً<textarea id="txt" readonly></textarea></label>
+  <button type="button" class="sec" id="bNew">طلب جديد</button>
+</section>
+<footer>Link Real Estate Sy · Link.Real.Estate.Sy</footer>
+</div>
+<script>
+const WA="963967490739",KEY="lres-form-draft";
+const $=s=>document.querySelector(s),$$=s=>[...document.querySelectorAll(s)],F=document.forms.f;
+const FEATS=["مسبح","حديقة","إطلالة مميزة","مصعد","موقف سيارات","طاقة شمسية","تدفئة مركزية","بئر أو مصدر مياه","كهرباء ثلاث فاز","مفروش","شرفة أو تراس","سور ومدخل مستقل"];
+const LAND=["أرض زراعية","أرض سكنية"];
+$("#feats").innerHTML=FEATS.map(f=>`<label class="chip"><input type="checkbox" name="feat" value="${f}"><span>${f}</span></label>`).join("");
+const D={"٠":0,"١":1,"٢":2,"٣":3,"٤":4,"٥":5,"٦":6,"٧":7,"٨":8,"٩":9};
+const dg=s=>s.replace(/[٠-٩]/g,c=>D[c]);
+const v=n=>{const e=F.elements[n];return e&&e.value?dg(e.value.trim()):""};
+const reg=()=>v("region")=="أخرى"?v("regionOther"):v("region");
+const num=n=>v(n)?Number(v(n)).toLocaleString("en-US"):"";
+let s=1;
+function show(n){s=n;$$(".step").forEach(e=>e.hidden=e.dataset.s!=n);$$(".dot").forEach(d=>d.classList.toggle("on",+d.dataset.s<=n));
+ $("#bar").style.width=(n/3*100)+"%";$("#bBack").hidden=n==1;$("#bNext").hidden=n==3;scrollTo(0,0)}
+function ok(){for(const e of $$(`.step[data-s="${s}"] [required]`)){if(e.closest("[hidden]"))continue;if(!e.checkValidity()){e.reportValidity();return false}}return true}
+function sync(){const land=LAND.includes(v("type"));$$(".bld").forEach(e=>e.hidden=land);
+ const o=v("region")=="أخرى";$("#ro").hidden=!o;F.elements.regionOther.required=o;
+ $("#cnt").textContent=F.elements.desc.value.length+" / 300";
+ const feats=$$("[name=feat]:checked").map(e=>e.value);
+ const t=(v("type")||"عقار")+(reg()?" – "+reg():"");
+ const l=[v("area")&&"المساحة: "+num("area")+" م²",!land&&v("built")&&"مساحة البناء: "+num("built")+" م²",!land&&v("rooms")&&"الغرف: "+v("rooms")+(v("baths")?" · الحمامات: "+v("baths"):""),!land&&v("finish")&&"الإكساء: "+v("finish"),v("own")&&"الملكية: "+v("own"),feats.length&&"الميزات: "+feats.join("، "),v("desc")].filter(Boolean);
+ $("#pv").innerHTML=`<p><b>${esc(t)}</b></p>`+l.map(x=>`<p>${esc(x)}</p>`).join("")+`<p>كود العقار: يحدده المكتب</p><p class="pr">${v("price")?"السعر: "+num("price")+" $":"السعر: —"}</p>`;
+ try{localStorage.setItem(KEY,JSON.stringify([...new FormData(F)].filter(([k])=>k!="ok")))}catch(e){}}
+const esc=x=>String(x).replace(/[&<>"]/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]));
+function msg(){const land=LAND.includes(v("type")),o=(a,b)=>b?a+b:null,feats=$$("[name=feat]:checked").map(e=>e.value);
+ return ["*طلب عرض عقار للبيع – Link Real Estate Sy*","","*بيانات صاحب العلاقة*","الاسم: "+v("name"),"الهاتف: "+v("phone"),"الصفة: "+v("role"),o("أفضل وقت للتواصل: ",v("time")),"","*مواصفات العقار*","النوع: "+v("type"),"المنطقة: "+reg(),o("العنوان التفصيلي (للمكتب فقط): ",v("addr")),"المساحة الكلية: "+num("area")+" م²",!land?o("مساحة البناء: ",v("built")&&num("built")+" م²"):null,!land?o("الغرف: ",v("rooms")):null,!land?o("الحمامات: ",v("baths")):null,!land?o("الإكساء: ",v("finish")):null,"الملكية: "+v("own"),feats.length?"الميزات: "+feats.join("، "):null,o("وصف: ",v("desc")),"","*السعر*",num("price")+" $ ("+v("neg")+")","","أؤكد صحة البيانات وأوافق على نشر الإعلان من دون العنوان التفصيلي ورقم الهاتف."].filter(x=>x!==null).join("\n")}
+$("#bNext").onclick=()=>{if(ok())show(s+1)};
+$("#bBack").onclick=()=>show(s-1);
+$("#send").onclick=()=>{if(!ok())return;const m=msg(),u="https://wa.me/"+WA+"?text="+encodeURIComponent(m);
+ $("#txt").value=m;$("#again").href=u;F.hidden=true;$("#done").style.display="block";scrollTo(0,0);window.open(u,"_blank","noopener")};
+$("#bNew").onclick=()=>{F.reset();try{localStorage.removeItem(KEY)}catch(e){}$("#done").style.display="none";F.hidden=false;sync();show(1)};
+F.addEventListener("input",sync);F.addEventListener("change",sync);F.addEventListener("submit",e=>e.preventDefault());
+try{const d=JSON.parse(localStorage.getItem(KEY)||"[]");d.forEach(([k,val])=>{const els=[...F.querySelectorAll(`[name="${k}"]`)];els.forEach(e=>{if(e.type=="checkbox"||e.type=="radio"){if(e.value==val)e.checked=true}else e.value=val})})}catch(e){}
+sync();show(1);
+</script>
+</body>
+</html>
